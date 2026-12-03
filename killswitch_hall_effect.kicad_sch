@@ -1514,7 +1514,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "775 Ohm"
+		(property "Value" "820 Ohm"
 			(at 147.32 49.5299 0)
 			(effects
 				(font
@@ -1542,6 +1542,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 144.78 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey part #" "541-CRCW0805820RFKEAHPCT-ND"
 			(at 144.78 48.26 0)
 			(effects
 				(font
@@ -1629,6 +1638,15 @@
 				(hide yes)
 			)
 		)
+		(property "Digikey part #" "754-1133-1-ND"
+			(at 144.78 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "67efd566-2ae3-4826-a5e9-db2e8669762c")
 		)
@@ -1699,7 +1717,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "Digikey part #" "541-CRCW0805820RFKEAHPCT-ND"
 			(at 115.57 52.07 0)
 			(effects
 				(font
@@ -1770,6 +1788,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 144.78 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey part #" "738-RNCF0805DTE330RCT-ND"
 			(at 144.78 71.12 0)
 			(effects
 				(font
@@ -1857,6 +1884,15 @@
 				(hide yes)
 			)
 		)
+		(property "Digikey part #" "455-1720-ND"
+			(at 171.45 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "bff38541-2794-4406-98c7-00ac0649b0ea")
 		)
@@ -1929,6 +1965,15 @@
 			)
 		)
 		(property "LCSC Part #" ""
+			(at 130.81 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey part #" "TC7SZ17FLJ(CTCT-ND"
 			(at 130.81 60.96 0)
 			(effects
 				(font
@@ -2025,6 +2070,15 @@
 				(hide yes)
 			)
 		)
+		(property "Digikey part #" "754-1939-1-ND"
+			(at 144.78 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "eebecaae-1a64-412a-913b-36bd1f523c51")
 		)
@@ -2095,7 +2149,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "Digikey part #" "620-A1121EUA-T-ND"
 			(at 104.14 60.96 0)
 			(effects
 				(font
@@ -2244,6 +2298,15 @@
 			)
 		)
 		(property "LCSC Part #" ""
+			(at 83.82 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey part #" "399-C0805F104K1RACAUTOCT-ND"
 			(at 83.82 68.58 0)
 			(effects
 				(font
