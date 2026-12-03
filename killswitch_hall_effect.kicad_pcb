@@ -2523,7 +2523,7 @@
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 5.5 5.5)
-			(drill 3.6)
+			(drill 3.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(zone_connect 2)
