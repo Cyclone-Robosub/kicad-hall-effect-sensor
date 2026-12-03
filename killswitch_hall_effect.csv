@@ -1,0 +1,6 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"C1","1","C","","","","Capacitor_SMD:C_0805_2012Metric","~"
+"DB1","1","TC7SZ17F","","","","footprintsLib:TC7SZ17F",""
+"HE1","1","A1121EUA","","","","footprintsLib:A1211",""
+"J1","1","Conn_01x03","","","","Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical","~"
+"R1","1","R","","","","Resistor_SMD:R_0805_2012Metric","~"

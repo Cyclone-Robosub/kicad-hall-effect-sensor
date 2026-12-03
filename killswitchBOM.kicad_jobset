@@ -1,0 +1,17 @@
+{
+  "jobs": [],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "description": "",
+      "id": "16ca1a46-34bb-4ac3-8146-9e191fb5e3dd",
+      "only": [],
+      "settings": {
+        "output_path": "killswitchBOM"
+      },
+      "type": "folder"
+    }
+  ]
+}
